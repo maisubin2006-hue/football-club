@@ -1,0 +1,7 @@
+Dán:
+
+*.class
+bin/
+.vscode/
+.idea/
+out/
